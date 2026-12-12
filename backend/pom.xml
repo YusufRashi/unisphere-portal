@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -18,7 +18,7 @@
 
     <properties>
         <java.version>25</java.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <openpdf.version>3.0.5</openpdf.version>
         <!-- Placeholder so tools like JaCoCo can prepend agents via @{argLine}. -->
         <argLine/>
@@ -126,7 +126,7 @@
             <!-- In-process SMTP server for the mailer tests. -->
             <groupId>com.icegreen</groupId>
             <artifactId>greenmail-junit5</artifactId>
-            <version>2.1.15</version>
+            <version>2.1.17</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
